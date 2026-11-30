@@ -488,7 +488,7 @@
                 "open_issues": 7,
                 "owner": "spcl",
                 "repo": "graph-of-thoughts",
-                "stars": 2852,
+                "stars": 2853,
                 "topics": [
                   "graph-of-thoughts",
                   "graph-structures",
@@ -560,7 +560,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:56:30.823Z",
+    "last_updated": "2026-11-30T03:17:47.987Z",
     "original_repository_info": {
       "archived": false,
       "description": "Papers about large graph models.",
