@@ -65,7 +65,7 @@
                     "open_issues": 2,
                     "owner": "LechengKong",
                     "repo": "OneForAll",
-                    "stars": 259,
+                    "stars": 260,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:03:55.355Z"
@@ -488,7 +488,7 @@
                 "open_issues": 7,
                 "owner": "spcl",
                 "repo": "graph-of-thoughts",
-                "stars": 2852,
+                "stars": 2853,
                 "topics": [
                   "graph-of-thoughts",
                   "graph-structures",
@@ -560,7 +560,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:38:03.203Z",
+    "last_updated": "2026-12-02T17:21:21.409Z",
     "original_repository_info": {
       "archived": false,
       "description": "Papers about large graph models.",
